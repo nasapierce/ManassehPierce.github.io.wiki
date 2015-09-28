@@ -4,7 +4,7 @@ Tessellation is a 3D blocks mod for MCPE (Minecraft Pocket Edition) and is not o
 
 Tessellation downloads can be found [here](manassehpierce.github.io).
 
-> Blocks that are 3D
+### Blocks that are 3D
 * Stone Bricks *all variants*
 * Cake **Bug: Wont render after eaten**
 * Crafting Table
